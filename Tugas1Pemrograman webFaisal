@@ -1,0 +1,56 @@
+<html>
+  <head>
+    <title>Biodata FAISAL DERMAWAN</title>
+  </head>
+  <body>
+    <ol>
+      <li>Nama : FAISAL DERMAWAN</li>
+      <li>NIM : 20230302007</li>
+      <li>Mata Kuliah : PEMROGRAMAN WEB</li>
+      <li>Tempat/Tanggal Lahir : WATUBAING / 25 JULI 2003</li>
+      <li>
+        Alamat :<br />
+        LIWUN WODON <br />
+        , Nusa Tenggara Timur
+      </li>
+      <li>
+        Riwayat Pendidikan :
+        <ol>
+          <li>SD : SDK 130 TANJUNG DARAT</li>
+          <li>SMP : SMP MUHAMMADIYAH DARAT PANTAI</li>
+          <li>SMA : SMA MUHAMMADIYAH MAUMERE</li>
+        </ol>
+      </li>
+      <li>
+        Email :
+        <a href="faisaldermawan25@gmail.com">faisaldermawan25@gmail.com</a>
+      </li>
+      <li>
+        Website :
+        <a href="https://informatika.unimof.ac.id/">informatika.unimof.ac.id</a>
+      </li>
+      <li>
+        Hobby :
+        <ol>
+          <li>Sepak Bola</li>
+          <li>Memancing</li>
+          <li>Game</li>
+        </ol>
+      </li>
+      <hr />
+      <li>
+        Diskripsi Pribadi Saya : <br />
+        Saya adalah seorang mahasiswa Informatika semester 5 di Universitas
+        Muhammadiyah Maumere,<br />
+        Saya adalah Mahasiswa yang aktif dalam bidang akademik<br />
+        Saya memiliki minat yang besar dalam dunia olahraga.<br />
+
+        <br />
+        <q
+          >SAYA BANYAK MENGIKUTI TURNAMEN FUTSAL TAPI TIDAK PERNAH MENJADI JUARA
+          SEKALIPUN
+        </q>
+      </li>
+    </ol>
+  </body>
+</html>
